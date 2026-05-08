@@ -405,12 +405,12 @@ curl -X POST http://localhost:8080/api/upload
 {
 "success": true,
 "resumeId": 1,
-"candidateName": "DEEPAK",
+"candidateName": "DINESH",
 "data": {
 "id": 1,
-"candidateName": "DEEPAK",
-"email": "deepak@gmail.com",
-"phone": "+91-9550669218",
+"candidateName": "DINESH",
+"email": "maddinaladinesh2005@gmail.com",
+"phone": "+91-6300149572",
 "skills": "Java, Spring Boot, MySQL, REST APIs",,
 "education": "B.Tech Computer Science, VIT"
 }
@@ -437,14 +437,14 @@ curl -X POST http://localhost:8080/api/match
 "results": [
 {
 "resumeId": 1,
-"candidateName": "Deepak",
+"candidateName": "Dinesh",
 "matchScore": 8.5,
 "justification": "Strong match for the Senior Java Developer position. The candidate has 3 years of hands-on experience with Java and Spring Boot, which aligns well with the technical requirements. Skills in REST APIs and MySQL demonstrate full-stack capabilities. However, the candidate has only 3 years of experience while the job requires 5+, and there's no mention of cloud technologies like AWS or Docker. Overall, a solid candidate who could grow into the role with some upskilling in cloud platforms.",
 "skills": "Java, Spring Boot, MySQL, REST APIs",
 "experience": "3 years as Java Developer at TechCorp",
 "education": "B.Tech Computer Science, NIT",
-"email": "deepak@gmail.com",
-"phone": "+91-9550669218"
+"email": "maddinaladinesh2005@gmail.com",
+"phone": "+91-6300149572"
 },
 {
 "resumeId": 2,
@@ -484,9 +484,9 @@ curl -X GET http://localhost:8080/api/resumes
 [
 {
 "id": 1,
-"candidateName": "DEEPAK",
-"email": "deepak@gmail.com",
-"phone": "+91-9550669218",
+"candidateName": "DINESH",
+"email": "maddinaladinesh2005@gmail.com",
+"phone": "+91-6300149572",
 "skills": "Java, Spring Boot, MySQL",
 "experience": "3 years as Java Developer",
 "education": "B.Tech Computer Science",
@@ -604,9 +604,9 @@ smart-resume-screener/
 
 ## 👨‍💻 Author
 
-**Addala Deepak**
-- GitHub: [@DEEPAKADDALA](https://github.com/DEEPAKADDALA)
-- Email: deepakaddala24@gmail.com
+**Maddinala Dinesh**
+- GitHub: [@MADDINALADINESH](https://github.com/Maddinaladinesh)
+- Email: maddinaladinesh2005@gmail.com
 
 ---
 
